@@ -1,0 +1,13 @@
+name: PvPChamps
+version: '1.0'
+main: yiyis.Main
+api-version: '1.21'
+commands:
+  teams: {description: Menu de equipos}
+  spectate: {description: Ver una pelea, usage: '/spectate <jugador|salir>'}
+  probar: {description: Modo de prueba, permission: yiyis.admin}
+  stats: {description: Ver estadisticas, usage: '/stats [jugador]'}
+  champs: {description: Recargar scoreboard, usage: '/champs reload'}
+  lobby: {description: Volver al lobby}
+permissions:
+  yiyis.admin: {default: op}
